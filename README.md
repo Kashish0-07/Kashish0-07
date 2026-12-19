@@ -1,143 +1,172 @@
-<!-- =====================================================
-     KASHISH | GITHUB PROFILE
-     Theme: Midnight / Professional
-====================================================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090F,50:211044,100:123C68&height=190&section=header&text=KASHISH&fontSize=65&fontColor=FFFFFF&fontAlignY=48&desc=LEARNING%20%E2%80%A2%20BUILDING%20%E2%80%A2%20EVOLVING&descSize=14&descAlignY=75&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050510,35:171044,70:253C9A,100:050510&text=KASHISH&fontColor=FFFFFF&fontSize=78&fontAlignY=48&stroke=8B5CF6&strokeWidth=1&desc=ENGINEERING%20MY%20WAY%20INTO%20TECH&descSize=13&descAlignY=68" width="100%" />
 
 <br/>
 
-### AI & Data Science Student · Developer in Progress
-
-*Curious about technology. Focused on building things that matter.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=AI+%26+DATA+SCIENCE+STUDENT;PYTHON+%2F+NUMPY+%2F+PROBLEM+SOLVING;BUILDING+IDEAS+INTO+REALITY" />
 
 <br/>
 
-[GitHub](https://github.com/Kashish0-07) &nbsp;·&nbsp; Exploring Python, Data Science & AI
+`INDIA` &nbsp; / &nbsp; `AI & DATA SCIENCE` &nbsp; / &nbsp; `OPEN TO LEARNING`
 
 </div>
 
----
+<br/>
 
-## 01 / ABOUT
+```text
+┌─────────────────────────────────────────────────────────┐
+│  $ whoami                                               │
+│                                                         │
+│  Kashish                                                │
+│  AI & Data Science Student                              │
+│                                                         │
+│  Curious mind. Technical learner. Future builder.       │
+│                                                         │
+│  $ currently --learning                                 │
+│  > Python                                               │
+│  > NumPy                                                │
+│  > Data Science                                         │
+│  > Artificial Intelligence                              │
+│                                                         │
+│  $ status                                                │
+│  > Learning mode: ACTIVE                                │
+│  > Building mode: ACTIVE                                │
+└─────────────────────────────────────────────────────────┘
+```
 
-I'm Kashish, an Artificial Intelligence & Data Science student interested in understanding how technology works and how it can solve real-world problems.
+## `01` — THE PERSON BEHIND THE CODE
 
-Currently, I'm focusing on strengthening my programming fundamentals, exploring data-driven technologies and turning what I learn into practical projects.
+I'm Kashish, a B.Tech student exploring the intersection of programming, data and intelligent systems.
 
-- 🎓 B.Tech — Artificial Intelligence & Data Science
-- 🐍 Learning Python and NumPy
-- 📊 Exploring Data Science and data analysis
-- 🤖 Interested in Artificial Intelligence & Machine Learning
-- ⚡ Learning by experimenting, building and improving
+I enjoy understanding how things work, experimenting with new technologies and converting concepts into practical projects.
 
----
+My current goal is simple: build strong fundamentals, develop real skills and create things worth sharing.
 
-## 02 / CURRENT FOCUS
+<br/>
+
+## `02` — TECH STACK / ENVIRONMENT
 
 <div align="center">
 
-| AREA | CURRENT EXPLORATION |
-|:---|:---|
-| Programming | Python · C++ |
-| Data | NumPy · Data Analysis |
-| Development | Git · GitHub · VS Code |
-| Future interests | Machine Learning · AI |
+**LANGUAGES**
 
-</div>
-
-**The approach:** Understand the fundamentals → Practise consistently → Build projects → Improve through experimentation.
-
----
-
-## 03 / TECHNOLOGY
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Currently%20exploring-NumPy-8B5CF6?style=flat-square" />
-<img src="https://img.shields.io/badge/Interested%20in-AI%20%26%20ML-3B82F6?style=flat-square" />
-<img src="https://img.shields.io/badge/Field-Data%20Science-06B6D4?style=flat-square" />
+**DEVELOPMENT TOOLS**
 
-</div>
-
----
-
-## 04 / SELECTED WORK
-
-### 01 — LanePulse
-
-**AI-Powered Emergency Green Corridor System**
-
-Exploring an intelligent traffic coordination system designed to help emergency vehicles navigate through traffic using an emergency green corridor concept.
-
-`AI` `Python` `React` `Node.js` `FastAPI`
-
-[Explore the project →](https://github.com/Sachin-Tiwarii/LanePulse)
-
-### 02 — Python Learning Projects
-
-**Learning through code, one concept at a time.**
-
-A collection of programming exercises and small projects as I strengthen my Python fundamentals.
-
-*More projects coming soon.*
-
----
-
-## 05 / LEARNING ROADMAP
-
-<div align="center">
-
-**CURRENTLY BUILDING MY FOUNDATION**
-
-</div>
-
-- [x] Python fundamentals
-- [ ] NumPy and numerical computing
-- [ ] Data analysis with Pandas
-- [ ] Data visualization
-- [ ] SQL and database concepts
-- [ ] Machine Learning fundamentals
-- [ ] Build practical AI projects
-
-*This roadmap evolves as I learn and explore new technologies.*
-
----
-
-## 06 / GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="90%" src="https://github-readme-stats.vercel.app/api?username=Kashish0-07&show_icons=true&hide_border=true&bg_color=09090F&title_color=A78BFA&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashish0-07&layout=compact&hide_border=true&bg_color=09090F&title_color=A78BFA&text_color=CBD5E1" />
+**EXPLORING**
+
+<img src="https://img.shields.io/badge/NumPy-8B5CF6?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Data%20Science-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/AI%20%26%20ML-06B6D4?style=flat-square" />
 
 </div>
 
----
+<br/>
 
-## 07 / BEYOND THE CODE
+## `03` — CURRENT OPERATIONS
 
-I believe growth comes from staying curious, asking questions and being willing to start from zero.
-
-I'm always open to learning opportunities, meaningful collaborations and interesting ideas.
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-FFFFFF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Kashish0-07)
+| TRACK | FOCUS | STATUS |
+|:---|:---|:---|
+| Python | Programming fundamentals | Learning |
+| NumPy | Numerical computing | Exploring |
+| Data Science | Data analysis | Upcoming |
+| AI / ML | Intelligent systems | Exploring |
+| Git & GitHub | Version control | Practising |
 
 <br/>
 
-*One step at a time. One project at a time.*
+## `04` — SELECTED PROJECTS
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:123C68,50:211044,100:09090F&height=85&section=footer" />
+### 01. LanePulse
+
+**AI-POWERED EMERGENCY GREEN CORRIDOR**
+
+An intelligent traffic coordination concept designed to support emergency vehicles through optimized traffic signals and green corridor management.
+
+`PYTHON` `FASTAPI` `NODE.JS` `REACT`
+
+[↗ View project repository](https://github.com/Sachin-Tiwarii/LanePulse)
+
+---
+
+### 02. Python Playground
+
+**LEARNING THROUGH EXPERIMENTATION**
+
+A growing collection of Python exercises, small projects and programming experiments.
+
+`PYTHON` `LOGIC` `PROBLEM SOLVING`
+
+[↗ Explore my repositories](https://github.com/Kashish0-07?tab=repositories)
+
+<br/>
+
+## `05` — THE ROAD AHEAD
+
+```text
+FOUNDATIONS
+    │
+    ├── Python
+    ├── C++
+    └── Problem Solving
+          │
+          ▼
+DATA & COMPUTING
+    │
+    ├── NumPy
+    ├── Pandas
+    └── Data Visualization
+          │
+          ▼
+INTELLIGENT SYSTEMS
+    │
+    ├── Machine Learning
+    ├── Artificial Intelligence
+    └── Real-world Projects
+```
+
+<br/>
+
+## `06` — GITHUB / LIVE METRICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Kashish0-07&show_icons=true&hide_border=true&bg_color=080812&title_color=A78BFA&icon_color=60A5FA&text_color=D1D5DB" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashish0-07&layout=compact&hide_border=true&bg_color=080812&title_color=A78BFA&text_color=D1D5DB" width="49%" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=Kashish0-07&theme=transparent&hide_border=true&ring=8B5CF6&fire=60A5FA&currStreakLabel=A78BFA" width="70%" />
+
+</div>
+
+<br/>
+
+## `07` — CONNECT
+
+<div align="center">
+
+<a href="https://github.com/Kashish0-07">
+<img src="https://img.shields.io/badge/GITHUB-050510?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-050510?style=for-the-badge&logo=linkedin&logoColor=60A5FA" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:050510,50:211044,100:123C68&text=STAY%20CURIOUS.&fontColor=FFFFFF&fontSize=24&fontAlignY=55" width="100%" />
+
+<sub>DESIGNED THROUGH CURIOSITY · BUILT THROUGH CONSISTENCY</sub>
 
 </div>
