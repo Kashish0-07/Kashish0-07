@@ -1,120 +1,143 @@
-<!-- 🌈 COLORFUL GITHUB PROFILE README -->
+<!-- =====================================================
+     KASHISH | GITHUB PROFILE
+     Theme: Midnight / Professional
+====================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hey%20There!%20I'm%20Kashish%20👋&fontSize=35&fontAlignY=38&animation=twinkling&fontColor=ffffff" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090F,50:211044,100:123C68&height=190&section=header&text=KASHISH&fontSize=65&fontColor=FFFFFF&fontAlignY=48&desc=LEARNING%20%E2%80%A2%20BUILDING%20%E2%80%A2%20EVOLVING&descSize=14&descAlignY=75&animation=fadeIn" />
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+Student+%F0%9F%8E%93;Learning+Python+%26+NumPy+%F0%9F%90%8D;Exploring+the+World+of+AI+%F0%9F%A4%96;Learning+%7C+Building+%7C+Growing+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+<br/>
+
+### AI & Data Science Student · Developer in Progress
+
+*Curious about technology. Focused on building things that matter.*
+
+<br/>
+
+[GitHub](https://github.com/Kashish0-07) &nbsp;·&nbsp; Exploring Python, Data Science & AI
 
 </div>
 
 ---
 
-## 🌸 About Me
+## 01 / ABOUT
 
-Hey! I'm **Kashish**, an enthusiastic learner exploring the world of technology and programming.
+I'm Kashish, an Artificial Intelligence & Data Science student interested in understanding how technology works and how it can solve real-world problems.
 
-- 🎓 B.Tech Student in Artificial Intelligence & Data Science.
-- 🐍 Learning Python and exploring NumPy.
-- 📊 Interested in Data Science, AI and Machine Learning.
-- 💻 Practising programming through small projects.
-- 🌱 Believer in learning something new every day.
-- 🚀 My goal is to turn ideas into real-world projects.
+Currently, I'm focusing on strengthening my programming fundamentals, exploring data-driven technologies and turning what I learn into practical projects.
 
----
-
-## 💻 My Tech Stack
-
-### Languages
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp" />
-</p>
-
-### Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-### Currently Exploring
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Data%20Science-FF6F61?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge" />
-</p>
+- 🎓 B.Tech — Artificial Intelligence & Data Science
+- 🐍 Learning Python and NumPy
+- 📊 Exploring Data Science and data analysis
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- ⚡ Learning by experimenting, building and improving
 
 ---
 
-## 🌱 My Learning Journey
-
-| Topic | My Focus |
-|---|---|
-| Python | Building programming fundamentals |
-| NumPy | Arrays, operations and data manipulation |
-| C++ | Strengthening problem-solving skills |
-| Data Science | Exploring data analysis |
-| AI & ML | Understanding intelligent systems |
-| Git & GitHub | Version control and project management |
-
----
-
-## 🚀 Projects I'm Exploring
-
-### 🐍 Python Projects
-Practising Python concepts through small coding projects and experiments.
-
-### 🚦 LanePulse
-Exploring an AI-powered emergency green corridor system to help emergency vehicles navigate traffic.
-
-*More projects coming soon!*
-
----
-
-## 📊 GitHub Analytics
+## 02 / CURRENT FOCUS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Kashish0-07&show_icons=true&theme=radical&hide_border=true&rank_icon=github" height="165"/>
+| AREA | CURRENT EXPLORATION |
+|:---|:---|
+| Programming | Python · C++ |
+| Data | NumPy · Data Analysis |
+| Development | Git · GitHub · VS Code |
+| Future interests | Machine Learning · AI |
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashish0-07&layout=compact&theme=radical&hide_border=true" height="165"/>
+</div>
 
-<img src="https://streak-stats.demolab.com?user=Kashish0-07&theme=radical&hide_border=true" width="70%"/>
+**The approach:** Understand the fundamentals → Practise consistently → Build projects → Improve through experimentation.
+
+---
+
+## 03 / TECHNOLOGY
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Currently%20exploring-NumPy-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/Interested%20in-AI%20%26%20ML-3B82F6?style=flat-square" />
+<img src="https://img.shields.io/badge/Field-Data%20Science-06B6D4?style=flat-square" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Graph
+## 04 / SELECTED WORK
+
+### 01 — LanePulse
+
+**AI-Powered Emergency Green Corridor System**
+
+Exploring an intelligent traffic coordination system designed to help emergency vehicles navigate through traffic using an emergency green corridor concept.
+
+`AI` `Python` `React` `Node.js` `FastAPI`
+
+[Explore the project →](https://github.com/Sachin-Tiwarii/LanePulse)
+
+### 02 — Python Learning Projects
+
+**Learning through code, one concept at a time.**
+
+A collection of programming exercises and small projects as I strengthen my Python fundamentals.
+
+*More projects coming soon.*
+
+---
+
+## 05 / LEARNING ROADMAP
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
+**CURRENTLY BUILDING MY FOUNDATION**
+
+</div>
+
+- [x] Python fundamentals
+- [ ] NumPy and numerical computing
+- [ ] Data analysis with Pandas
+- [ ] Data visualization
+- [ ] SQL and database concepts
+- [ ] Machine Learning fundamentals
+- [ ] Build practical AI projects
+
+*This roadmap evolves as I learn and explore new technologies.*
+
+---
+
+## 06 / GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=Kashish0-07&show_icons=true&hide_border=true&bg_color=09090F&title_color=A78BFA&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github" />
+
+<br/><br/>
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashish0-07&layout=compact&hide_border=true&bg_color=09090F&title_color=A78BFA&text_color=CBD5E1" />
 
 </div>
 
 ---
 
-## 🌐 Let's Connect
+## 07 / BEYOND THE CODE
+
+I believe growth comes from staying curious, asking questions and being willing to start from zero.
+
+I'm always open to learning opportunities, meaningful collaborations and interesting ideas.
 
 <div align="center">
 
-<a href="https://github.com/Kashish0-07">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-FFFFFF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Kashish0-07)
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<br/>
 
-</div>
+*One step at a time. One project at a time.*
 
----
-
-<div align="center">
-
-### ✨ "Learning never stops, and neither does curiosity."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:123C68,50:211044,100:09090F&height=85&section=footer" />
 
 </div>
