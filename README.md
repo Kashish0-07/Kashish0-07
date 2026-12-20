@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/banner.jpeg" width="100%" height="220" />
+  <img src="./assets/banner.jpeg" width="100%" />
 </p>
 <h2 align="center">Hi, I'm Kashish.</h2>
 
