@@ -11,3 +11,15 @@
   Interested in Data Science, Data Visualization and Machine Learning.
   Currently learning and exploring how data can solve real-world problems.
 </p>
+
+<h3 align="left">Tools & Technologies</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+</p>
+
+<h3 align="left">Currently Learning</h3>
+
+<p align="left">
+  Data Visualization · Machine Learning
+</p>
