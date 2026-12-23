@@ -18,7 +18,7 @@ I have learned Python, NumPy, Pandas, MySQL and MongoDB.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,numpy,pandas,git,github,vscode&theme=dark" alt="Python, NumPy, Pandas, Git, GitHub, VS Code" />
+<img src="./assets/toolkit.svg" alt="Python, NumPy, Pandas, Git, GitHub, VS Code" width="100%" />
 
 </div>
 
@@ -30,7 +30,7 @@ I have learned Python, NumPy, Pandas, MySQL and MongoDB.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kashish0-07&bg_color=070605&color=b30f1f&line=b30f1f&point=e8e1d5&area=true&area_color=6b0a14&hide_border=true&hide_title=true&radius=0" alt="Contribution graph" width="100%" />
+<img src="./assets/contributions.svg" alt="Contribution activity" width="100%" />
 
 </div>
 
@@ -38,8 +38,7 @@ I have learned Python, NumPy, Pandas, MySQL and MongoDB.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Kashish0-07&background=070605&border=14110f&ring=b30f1f&fire=b30f1f&currStreakNum=e8e1d5&sideNums=e8e1d5&currStreakLabel=b30f1f&sideLabels=b30f1f&dates=8a7a66&stroke=2a2a2a" alt="GitHub streak" />
-<img src="https://github-readme-stats.vercel.app/api?username=Kashish0-07&show_icons=true&hide_title=true&hide_border=false&border_color=14110f&bg_color=070605&text_color=e8e1d5&icon_color=b30f1f" alt="GitHub stats" height="165" />
+<img src="./assets/numbers.svg" alt="Contributions, streak, repositories, stars, followers" width="100%" />
 
 </div>
 
@@ -52,7 +51,7 @@ I have learned Python, NumPy, Pandas, MySQL and MongoDB.
 <div align="center">
 
 <a href="https://github.com/Kashish0-07"><img src="./assets/btn-github.svg" alt="GitHub" width="300" /></a>
-<a href="YOUR_LINKEDIN_URL"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="300" /></a>
+<a href="https://www.linkedin.com/in/kashish-rathore-b46315370"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="300" /></a>
 
 </div>
 
