@@ -8,9 +8,11 @@
 
 <div align="center"><img src="./assets/sec-about.svg" alt="Who Am I" width="100%" /></div>
 
-**B.Tech student in Artificial Intelligence & Data Science.** I'm interested in Data Science, Data Visualization and Machine Learning.
+**B.Tech student in Artificial Intelligence & Data Science at CDGi, India.** I'm interested in turning raw data into something you can understand and act on.
 
-I have learned Python, NumPy, Pandas, MySQL and MongoDB.
+My main interests are Data Science, Data Visualization and Machine Learning. Right now I'm learning to visualize data and building my foundation in machine learning.
+
+I've learned Python, NumPy and Pandas for working with data, and MySQL and MongoDB for storing it.
 
 <div align="center"><img src="./assets/quote.svg" alt="Data is just noise until someone listens closely." width="100%" /></div>
 
